@@ -1,5 +1,11 @@
 # Notes for the future
 
+## For 2027
+
+- Students still think it's too fast
+  * Add worked examples from Kery/Royle books
+
+
 ## For 2026
 
 - Quiz students before day 1
